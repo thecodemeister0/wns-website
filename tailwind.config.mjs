@@ -2,6 +2,14 @@
 const config = {
   theme: {
     extend: {
+      colors: {
+        'wns-orange': '#E07509',
+        'wns-dark': '#1a1a1a', // A very dark gray, close to black
+      },
+      fontFamily: {
+        sans: ['Montserrat', 'sans-serif'], // Body/UI font
+        heading: ['Bebas Neue', 'sans-serif'], // Display/headings font
+      },
       typography: {
         DEFAULT: {
           css: [
@@ -11,6 +19,22 @@ const config = {
               h1: {
                 fontWeight: 'normal',
                 marginBottom: '0.25em',
+                fontFamily: 'Bebas Neue, sans-serif', // Apply Bebas Neue to headings
+              },
+              h2: {
+                fontFamily: 'Bebas Neue, sans-serif', // Apply Bebas Neue to headings
+              },
+              h3: {
+                fontFamily: 'Bebas Neue, sans-serif', // Apply Bebas Neue to headings
+              },
+              h4: {
+                fontFamily: 'Bebas Neue, sans-serif', // Apply Bebas Neue to headings
+              },
+              h5: {
+                fontFamily: 'Bebas Neue, sans-serif', // Apply Bebas Neue to headings
+              },
+              h6: {
+                fontFamily: 'Bebas Neue, sans-serif', // Apply Bebas Neue to headings
               },
             },
           ],

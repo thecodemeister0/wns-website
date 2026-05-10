@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;700&display=swap');
+
 @import 'tailwindcss';
 @import 'tw-animate-css';
 
@@ -83,6 +85,15 @@
     .container {
       max-width: var(--breakpoint-2xl);
     }
+  }
+
+  .section-grid {
+    background-color: #f8f9fc;
+    background-image:
+      linear-gradient(rgba(15, 23, 42, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+    background-size: 64px 64px;
+    background-position: center;
   }
 }
 

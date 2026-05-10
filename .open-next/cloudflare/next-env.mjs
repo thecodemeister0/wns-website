@@ -1,0 +1,3 @@
+export const production = {"DATABASE_URL":"undefinedyour-database-name","PAYLOAD_SECRET":"fb185af84c8b24d8310802e6","NEXT_PUBLIC_SERVER_URL":"http://localhost:3000","CRON_SECRET":"YOUR_CRON_SECRET_HERE","PREVIEW_SECRET":"YOUR_SECRET_HERE"};
+export const development = {"DATABASE_URL":"undefinedyour-database-name","PAYLOAD_SECRET":"fb185af84c8b24d8310802e6","NEXT_PUBLIC_SERVER_URL":"http://localhost:3000","CRON_SECRET":"YOUR_CRON_SECRET_HERE","PREVIEW_SECRET":"YOUR_SECRET_HERE"};
+export const test = {"DATABASE_URL":"undefinedyour-database-name","PAYLOAD_SECRET":"fb185af84c8b24d8310802e6","NEXT_PUBLIC_SERVER_URL":"http://localhost:3000","CRON_SECRET":"YOUR_CRON_SECRET_HERE","PREVIEW_SECRET":"YOUR_SECRET_HERE"};

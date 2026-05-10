@@ -1,0 +1,12 @@
+name = "wns-site"
+compatibility_date = "2026-05-06"
+compatibility_flags = ["nodejs_compat"]
+main = ".open-next/worker.js"
+
+[assets]
+directory = ".open-next/assets"
+
+[[d1_databases]]
+binding = "wns"
+database_name = "wns"
+database_id = "9ba0661b-1210-4654-8645-a90d810999f3"

@@ -1,0 +1,18 @@
+feat: Add new homepage design and refactor layout
+
+This commit introduces a completely redesigned homepage with a modern, detailed layout.
+
+Key changes include:
+
+- **New Homepage:**
+  - Introduced a new homepage design.
+  - Created new components: `HeaderNew`, `DetailedServiceCard`, and `FeatureCard`.
+  - Refactored the homepage into its own file (`src/app/(frontend)/homepage.tsx`).
+
+- **Layout and Styling:**
+  - Removed Geist fonts.
+  - Updated the root layout.
+  - General style improvements.
+
+- **Configuration:**
+  - Updated `next.config.ts` and `package.json` to support the new structure.

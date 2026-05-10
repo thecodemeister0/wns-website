@@ -1,4 +1,5 @@
 import { sqliteD1Adapter } from '@payloadcms/db-d1-sqlite'
+import { sqliteAdapter } from '@payloadcms/db-sqlite'
 import sharp from 'sharp'
 import path from 'path'
 import { buildConfig, PayloadRequest } from 'payload'
@@ -14,10 +15,11 @@ import { Header } from './Header/config'
 import { plugins } from './plugins'
 import { defaultLexical } from '@/fields/defaultLexical'
 import { getServerSideURL } from './utilities/getURL'
-import migrations from './db/migrations'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
+
+const isCloudflare = !!(globalThis as any).cloudflare
 
 export default buildConfig({
   admin: {
@@ -56,11 +58,18 @@ export default buildConfig({
       ],
     },
   },
+
   // This config helps us configure global or default features that the other editors can inherit
   editor: defaultLexical,
-  db: sqliteD1Adapter({
-    binding: cloudflare.env.D1,
-  }),
+  db: isCloudflare
+    ? sqliteD1Adapter({
+        binding: (globalThis as any).cloudflare?.env?.wns,
+      })
+    : sqliteAdapter({
+        client: {
+          url: 'file:./dev.db',
+        },
+      }),
   collections: [Pages, Posts, Media, Categories, Users],
   cors: [getServerSideURL()].filter(Boolean),
   globals: [Header, Footer],
